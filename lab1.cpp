@@ -2,6 +2,8 @@
 
 using namespace std;
 
+// Problem: https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=5&page=show_problem&problem=319
+
 /*
     Class representing a graph of warehouses connected by shipping legs.
     Uses adjacency list representation.
@@ -77,11 +79,11 @@ public:
 
     // Solve the all of the datasets
     void solve() {
-        cout << "\nSHIPPING ROUTES OUTPUT\n\n";
+        cout << "SHIPPING ROUTES OUTPUT\n\n";
         for (int dataset = 1; dataset <= numDatasets; dataset++) {
             processDataset(dataset);
         }
-        cout << "END OF OUTPUT";
+        cout << "\nEND OF OUTPUT";
     }
 
 private:
@@ -94,7 +96,7 @@ private:
         readWarehouses(graph, numWarehouses);
         readLegs(graph, numLegs);
 
-        cout << "DATA SET " << datasetNumber << "\n\n";
+        cout << "\nDATA SET " << datasetNumber << "\n\n";
         processShipments(graph, numShipments);
     }
 
